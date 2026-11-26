@@ -6,20 +6,22 @@
 
 **[Download ProjectR on the App Store](https://apps.apple.com/us/app/projectr-racing-manager/id6830888927)**
 
+## Vanilla 1.2 preview
+
+Vanilla 1.2 has been submitted to Apple and is waiting for review. It refreshes the garage, adds Light, Dark and System appearance, smooths menu motion, improves Driver-screen responsiveness, and introduces richer circuit scenery and a new podium presentation. Existing careers, achievements, purchases and optional iCloud sync remain compatible. The App Store may offer the previous version until the update is approved and released.
+
 <table>
+  <tr><th>Your team’s garage</th><th>Race and pit wall</th><th>Earn your podium</th></tr>
   <tr>
-    <th>Race and pit wall</th>
-    <th>Plan your strategy</th>
-    <th>Explore circuits</th>
-  </tr>
-  <tr>
-    <td><img src="assets/screenshots/san-francisco-race.png" width="245" alt="San Francisco race screen showing cars, lap progress, and pit-wall commands"></td>
-    <td><img src="assets/screenshots/race-strategy.png" width="245" alt="Pre-race tire selection and planned pit-stop controls"></td>
-    <td><img src="assets/screenshots/trichy-circuit.png" width="245" alt="Trichy circuit guide with curved road geometry and a Rockfort backdrop"></td>
+    <td><img src="assets/screenshots/garage-1.2.png" width="245" alt="Vanilla 1.2 garage with team colors and a neon team sign"></td>
+    <td><img src="assets/screenshots/race-1.2.png" width="245" alt="San Francisco race with timing and pit-wall strategy controls"></td>
+    <td><img src="assets/screenshots/podium-1.2.png" width="245" alt="Vanilla 1.2 podium ceremony and race result"></td>
   </tr>
 </table>
 
-These are captures of the native app running in the simulator, placed in presentation frames.
+These are actual Vanilla 1.2 iPhone simulator captures in presentation frames, using a fictional career.
+
+[Official website](https://driftwallets.com/projectr/) · [Player support](https://driftwallets.com/projectr/support/) · [Privacy policy](https://driftwallets.com/projectr/privacy/)
 
 ## The game
 
@@ -36,7 +38,7 @@ There are **seven racing tours, 64 locations, and 322 scheduled race weekends**.
 
 I developed ProjectR through a combination of hands-on programming and AI-assisted development. Throughout the process, I worked on feature design, implementation, debugging, testing, and refining the gameplay experience. The project has been an opportunity to strengthen my technical knowledge while taking an idea through to a published iOS application.
 
-For the initial release, I focused primarily on gameplay logic and functionality. After developing and testing the app through Xcode and TestFlight, I released it on the App Store. I plan to continue improving the UI, animations, and gameplay through future updates.
+For the initial release, I focused primarily on gameplay logic and functionality. After developing and testing the app through Xcode and TestFlight, I released it on the App Store. For Vanilla 1.2, I focused on garage detail, appearance options, menu motion, circuit scenery and the race-results presentation, while preserving the existing career and purchase systems.
 
 ## How it works
 
@@ -78,4 +80,4 @@ Swift, SwiftUI, Swift Concurrency, Observation, Combine, Canvas, TimelineView, C
 
 This is a documentation showcase and technical overview. It does **not** contain the full commercial source code or a runnable version of the project. The application code, private assets, and production configuration remain private. No open-source or asset-reuse license is granted.
 
-The technical notes describe the implementation reviewed on November 18, 2026.
+The architecture notes describe the implementation reviewed on November 18, 2026. The Vanilla 1.2 preview and screenshots were updated on November 26, 2026. Published by J$ Apps.
